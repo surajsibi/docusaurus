@@ -78,6 +78,7 @@ const config: Config = {
       respectPrefersColorScheme: true,
     },
     navbar: {
+      style:'primary',
       title: 'My Site',
       logo: {
         alt: 'My Site Logo',
@@ -90,12 +91,18 @@ const config: Config = {
           position: 'left',
           label: 'Tutorial',
         },
+        {
+          type: 'docsVersionDropdown',
+          position: 'right',
+          dropdownActiveClassDisabled: true,
+          versions: ['2.0', '1.0'],
+        },
         {to: '/blog', label: 'Blog', position: 'left'},
         {
           href: 'https://github.com/facebook/docusaurus',
           label: 'GitHub',
           position: 'right',
-        },
+        }
       ],
     },
     footer: {
